@@ -3,9 +3,9 @@
 Interactive Streamlit dashboard for the direct phone marketing campaigns of a Portuguese bank (May 2008 to November 2010).
 BIDM Section 5, Assignment 3.
 
-**Live URL:** _add your Streamlit Cloud link here after deploying (see STEPS_AR.md)_
+**Live URL:** [ https://bank-app-mbw4waskjf6frywa3wqvsm.streamlit.app/ ]
 
-**Repo:** _add your GitHub repo link here_
+**Repo:** [ https://github.com/esraa-nasser1/bank-app ]
 
 ## Data
 - **Source:** UCI Machine Learning Repository, *Bank Marketing* dataset (Moro, Cortez and Rita, 2011), real direct-marketing phone calls of a Portuguese banking institution. https://archive.ics.uci.edu/dataset/222/bank+marketing
